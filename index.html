@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Prevención del Maltrato</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #e0f7fa, #ffffff);
+}
+
+header {
+    background: linear-gradient(90deg, #00a8cc, #007ea7);
+    color: white;
+    text-align: center;
+    padding: 40px;
+    animation: fadeIn 2s;
+}
+
+nav {
+    background: #003459;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+section {
+    padding: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    animation: slideUp 1s;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+a.boton {
+    display: inline-block;
+    background: #00a8cc;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+a.boton:hover {
+    background: #007ea7;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #00a8cc;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #007ea7;
+}
+
+footer {
+    background: #003459;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {transform: translateY(30px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Prevención del Maltrato</h1>
+<p>Espacio informativo para estudiantes y docentes</p>
+</header>
+
+<nav>
+<a href="#que-es">¿Qué es?</a>
+<a href="#prevenir">Prevenir</a>
+<a href="#actuar">Actuar</a>
+<a href="#video">Video</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="que-es">
+<div class="card">
+<h2>¿Qué es el maltrato?</h2>
+<p>El maltrato es cualquier acción que daña a una persona física o emocionalmente. Puede ocurrir en la escuela, en casa o en línea.</p>
+<img src="https://cdn.pixabay.com/photo/2016/03/31/19/56/sad-1295560_1280.png">
+</div>
+</section>
+
+<section id="prevenir">
+<div class="card">
+<h2>¿Cómo prevenir el maltrato?</h2>
+<ul>
+<li>Respetar a los demás</li>
+<li>Promover el diálogo</li>
+<li>No participar en agresiones</li>
+<li>Denunciar situaciones de violencia</li>
+</ul>
+</div>
+</section>
+
+<section id="actuar">
+<div class="card">
+<h2>¿Qué hacer ante un caso?</h2>
+<ul>
+<li>Hablar con un docente o adulto</li>
+<li>No quedarse en silencio</li>
+<li>Apoyar a la víctima</li>
+<li>Buscar ayuda profesional</li>
+</ul>
+</div>
+</section>
+
+<section id="video">
+<div class="card">
+<h2>Video educativo</h2>
+<p>Haz clic para ver el video:</p>
+<a class="boton" href="https://www.youtube.com/watch?v=3dQz8F3Z0rE" target="_blank">
+Ver video educativo
+</a>
+</div>
+</section>
+
+<section id="contacto">
+<div class="card">
+<h2>Formulario de contacto</h2>
+<form>
+<input type="text" placeholder="Tu nombre" required>
+<input type="email" placeholder="Tu correo" required>
+<textarea placeholder="Escribe tu mensaje"></textarea>
+<button type="submit">Enviar</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>Proyecto educativo | Prevención del maltrato</p>
+</footer>
+
+</body>
+</html>
